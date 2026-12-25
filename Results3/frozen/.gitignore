@@ -1,0 +1,4 @@
+project/**
+!project/**/
+!project/**/*.py
+!project/pipeline.sh
